@@ -1,0 +1,36 @@
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background: #fff5f7;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.benefits h3 {
+    font-size: 14px;
+    margin: 9px 0;
+}
+
+.benefits p {
+    color: #777;
+    font-size: 12px;
+}
+
+footer {
+    background: #fafafa;
+    padding: 35px 6%;
+    color: #777;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer strong {
+    color: #282c3f;
+}
+
+@media (max-width: 650px) {
+    .benefits {
+        grid-template-columns: 1fr;
+    }
+}

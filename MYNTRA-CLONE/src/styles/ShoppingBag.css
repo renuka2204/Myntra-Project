@@ -1,0 +1,108 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: #0008;
+    z-index: 20;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.drawer {
+    width: min(450px, 100%);
+    background: white;
+    height: 100%;
+    padding: 24px;
+    overflow-y: auto;
+}
+
+.drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 18px;
+}
+
+.close-btn {
+    border: 0;
+    background: none;
+    font-size: 26px;
+}
+
+.bag-item {
+    display: flex;
+    gap: 14px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.bag-item img {
+    width: 90px;
+    height: 110px;
+    object-fit: cover;
+}
+
+.bag-details {
+    flex: 1;
+}
+
+.bag-details h4 {
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.bag-details p {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.quantity button {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.remove-btn {
+    border: 0;
+    background: none;
+    color: #ff3f6c;
+    font-size: 12px;
+    margin-top: 9px;
+}
+
+.summary {
+    margin-top: 22px;
+    border-top: 1px solid #ddd;
+    padding-top: 18px;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+.summary-total {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.checkout {
+    width: 100%;
+    margin-top: 15px;
+    padding: 15px;
+    background: #ff3f6c;
+    color: white;
+    border: 0;
+    font-weight: 800;
+}
